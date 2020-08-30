@@ -2,14 +2,14 @@ App 正在改变世界，丰富人们的生活，并为像您一样的开发者�
 
 这里面包含了app审核技巧和指南
 
-#[ 1. 安全 ](https://github.com/AppleDeveloperAccount/problem/wiki/1.-%E5%AE%89%E5%85%A8)
+[ #1. 安全🔗 ](https://github.com/AppleDeveloperAccount/problem/wiki/1.-%E5%AE%89%E5%85%A8)
 
-#[ 2. 性能 ](https://github.com/AppleDeveloperAccount/problem/wiki/2.-%E6%80%A7%E8%83%BD)
+[ #2. 性能🔗 ](https://github.com/AppleDeveloperAccount/problem/wiki/2.-%E6%80%A7%E8%83%BD)
 
-#[ 3. 商务 ](https://github.com/AppleDeveloperAccount/problem/wiki/3.-%E5%95%86%E5%8A%A1)
+[ #3. 商务🔗 ](https://github.com/AppleDeveloperAccount/problem/wiki/3.-%E5%95%86%E5%8A%A1)
 
-#[ 4. 设计 ](https://github.com/AppleDeveloperAccount/problem/wiki/4.-%E8%AE%BE%E8%AE%A1)
+[ #4. 设计🔗 ](https://github.com/AppleDeveloperAccount/problem/wiki/4.-%E8%AE%BE%E8%AE%A1)
 
-#[ 5. 法律 ](https://github.com/AppleDeveloperAccount/problem/wiki/5.-%E6%B3%95%E5%BE%8B)
+[ #5. 法律🔗 ](https://github.com/AppleDeveloperAccount/problem/wiki/5.-%E6%B3%95%E5%BE%8B)
 
-#[ 提交之后 ](https://github.com/AppleDeveloperAccount/problem/wiki/%E6%8F%90%E4%BA%A4%E4%B9%8B%E5%90%8E)
+[ #提交之后🔗 ](https://github.com/AppleDeveloperAccount/problem/wiki/%E6%8F%90%E4%BA%A4%E4%B9%8B%E5%90%8E)
