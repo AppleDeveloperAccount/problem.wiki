@@ -2,7 +2,7 @@ App 正在改变世界，丰富人们的生活，并为像您一样的开发者�
 
 这里面包含了app审核技巧和指南
 
-# [1. 安全 直达链接🔗](https://github.com/AppleDeveloperAccount/problem/wiki/1.-%E5%AE%89%E5%85%A8)
+[# 1. 安全 直达链接🔗](https://github.com/AppleDeveloperAccount/problem/wiki/1.-%E5%AE%89%E5%85%A8)
 
 [# 2. 性能 直达链接🔗](https://github.com/AppleDeveloperAccount/problem/wiki/2.-%E6%80%A7%E8%83%BD)
 
